@@ -4,8 +4,8 @@ Aplikasi **Pengolahan Citra Digital (PCD)** berbasis web yang dibangun secara ma
 
 ## 👤 Identitas Mahasiswa
 * **Nama:** Nailadhia Martafani
-* **NPM:** [Isi NPM Lengkap — akhiran 7]
 * **Kelas:** Ilmu Komputer B
+* **Universitas Lampung**
 
 ## 🌐 Live Demo & Video Penjelasan
 * **Live Demo (Vercel):** [https://uas-pcd-zeta.vercel.app/](https://uas-pcd-zeta.vercel.app/)
